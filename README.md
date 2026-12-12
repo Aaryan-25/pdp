@@ -7,7 +7,7 @@ The person using the pig can switch this off in the 🐷 menu ("Get new emotes f
 ## Add an emote
 
 1. Make a PNG strip: square frames side by side, transparent background, pixel art.
-   Leave 1 empty pixel under the feet. Any square frame size works.
+   Leave about 6 empty pixels under the feet. Any square frame size works.
 2. Put it in `emotes/` with a lowercase name, for example `emotes/surprise.png`.
 3. Add a line for it in `emotes/manifest.json`:
 
@@ -25,7 +25,7 @@ The person using the pig can switch this off in the 🐷 menu ("Get new emotes f
   `jump`, `held`, `look`, `lounge`, `rise`, `sashay`, `turn`, `wiggle`, `unturn`, `bow`, `paws`, `smug`, `yawn`,
   `shy`, `proud`) and your picture is used instead of the built-in one. Remove the line to get the original back.
 
-The pig's own frames are 64×64 with 1 empty pixel under the feet; emotes can be bigger (the birthday one is 80×80 to fit the hat).
+Size: 2 image pixels = 1 point on screen. The pig's own frames are 256×256 with the feet about 6 pixels above the bottom edge (that's 128 points tall on the Mac). Emotes can be bigger: the birthday one is 320×320 to fit the hat.
 
 ## The birthday emote
 
