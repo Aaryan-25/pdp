@@ -1,12 +1,12 @@
 {
-  "about": "Emotes for the desktop pig. Images only. Add a PNG strip (frames side by side, square frames, 3 empty pixels under the feet) and a line below. 'dates' are MM-DD days it plays by itself; leave [] to just add it to the pig's random moves.",
+  "about": "Pictures for the desktop pig (no code). Emotes: a PNG strip of square frames side by side. 'dates' (MM-DD) make it play by itself on that day. 'replaces' swaps one of the pig's own animations for your picture.",
   "emotes": [
     {
       "id": "birthday",
       "title": "Happy Birthday",
       "file": "birthday.png",
-      "frames": 8,
-      "fps": 8,
+      "frames": 10,
+      "fps": 9,
       "seconds": 8,
       "dates": [],
       "bubble": "Happy Birthday!! 🎂"

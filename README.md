@@ -7,7 +7,7 @@ The person using the pig can switch this off in the 🐷 menu ("Get new emotes f
 ## Add an emote
 
 1. Make a PNG strip: square frames side by side, transparent background, pixel art.
-   Leave about 3 empty pixels under the feet. Any frame size works (the pig is 52×52; 64×64 leaves room for hats).
+   Leave 1 empty pixel under the feet. Any square frame size works.
 2. Put it in `emotes/` with a lowercase name, for example `emotes/surprise.png`.
 3. Add a line for it in `emotes/manifest.json`:
 
@@ -21,6 +21,11 @@ The person using the pig can switch this off in the 🐷 menu ("Get new emotes f
 - `dates` — `MM-DD` days it plays by itself (every ~15 minutes, and whenever the pig is clicked that day).
   Leave `[]` and it just joins the pig's random moves.
 - `bubble` — optional speech bubble text (up to 60 characters)
+- `replaces` — optional: put one of the pig's own animation names here (`walk`, `run`, `stand`, `blink`, `sleep`,
+  `jump`, `held`, `look`, `lounge`, `rise`, `sashay`, `turn`, `wiggle`, `unturn`, `bow`, `paws`, `smug`, `yawn`,
+  `shy`, `proud`) and your picture is used instead of the built-in one. Remove the line to get the original back.
+
+The pig's own frames are 64×64 with 1 empty pixel under the feet; emotes can be bigger (the birthday one is 80×80 to fit the hat).
 
 ## The birthday emote
 
